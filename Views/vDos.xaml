@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Eclase_Jgualotuna.Views.vDos"
+             Title="vDos">
+    <VerticalStackLayout>
+        <Label 
+            Text="Vista DOS"
+            Style="{StaticResource labelGlobal}"
+            VerticalOptions="Center" 
+            HorizontalOptions="Center"
+            FontSize="20"/>
+
+        <!--objeto que recibe el dato-->
+        <Label
+            x:Name="lblDato1"
+            Style="{StaticResource labelGlobal}">
+        </Label>
+
+        <Label
+            x:Name="lblDato2"
+            Style="{StaticResource labelGlobal}">
+        </Label>
+
+    </VerticalStackLayout>
+</ContentPage>
+    
